@@ -19,25 +19,6 @@ Practical training, strategic guidance, and custom tools built around real workf
 
 <br/>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" width="33%">
-<h2>100%</h2>
-Employee&#8209;owned
-</td>
-<td align="center" width="33%">
-<h2>10+</h2>
-Clients shipped to
-</td>
-<td align="center" width="33%">
-<h2>5M+</h2>
-People impacted through software
-</td>
-</tr>
-</table>
-
-<br/>
-
 ## What we build
 
 - **Practical AI education** — training leaders and teams to actually use AI, not just talk about it.
