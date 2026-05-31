@@ -27,10 +27,6 @@ Practical training, strategic guidance, and custom tools built around real workf
 
 We work with businesses, nonprofits, education leaders, and public agencies — meeting each one where they already are.
 
-## How we work
-
-We ship real software. Our stack leans on **TypeScript**, **React / Next.js**, and deep **Microsoft 365 / SharePoint** integration, wired up with practical AI where it earns its place. Most of what we build lives here as private client work; the public repos below are the pieces we can share.
-
 <div align="center">
 
 <br/>
